@@ -28,7 +28,7 @@ Microsoft Excel (Pivot table and Visualization)
 <img src="image/2.png" width="600" height="450">
 
 3. Create a visual which include grant total in different channels.
-
+<img src="image/3.png" width="600" height="450">
 
 4. 
 5. 
