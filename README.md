@@ -22,4 +22,7 @@ Microsoft Excel (Pivot table and Visualization)
 
 ## Skill Demonstrated
 1. Create a pivot table by using Channels, campaign style, customer style and sales.
+<img src="images/1.png" width="600" height="450">
+
 2. 
+3. 
